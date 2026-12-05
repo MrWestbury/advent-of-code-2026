@@ -25,4 +25,4 @@ rustc-ice-*.txt
 
 # Advent of code rules
 input.txt
-test.txt
+test*.txt
